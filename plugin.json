@@ -1,0 +1,13 @@
+{
+  "id": "axiom-dots",
+  "name": "Dots 项目监督",
+  "version": "0.1.0",
+  "icon": "target",
+  "accent": "#f6b45b",
+  "description": "独立的 Dots 式项目监督器：只监督用户勾选的会话，以会话长期目标为完成标准（基本功能完善、无明显缺陷、可正常使用）；明确且低风险时自动回答待处理提问或发消息推进下一步，不确定时交还用户。只读审查，不直接改文件、不绕过权限。",
+  "author": "丁恒树",
+  "builtin": false,
+  "order": 105,
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/hding1314-hue/Axiom-Dots"
+}
